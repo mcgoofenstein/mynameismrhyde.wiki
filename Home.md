@@ -11,9 +11,9 @@ This stage is almost feature-complete as of March 27 2015 (5 months in).
 ## Analyze Data
 ###Goal:
 After obtaining sufficient market data, the plan is to use various machine learning and statistical approaches to tease out patterns and to learn predictive market indicators from the data. This will involve two stages:
-###1)Experimental:
+1)Experimental:
 At this stage, we will have obtained a large amount of data, and we will not know what to do with it. Several weeks or months should be spent making graphs and experimenting with various machine learning approaches and statistical models, and then playing with the outcomes of those approaches in order to decide which ones can most reliably yield profitable trading indicators.
-###2)Automated:
+2)Automated:
 After deciding which approach works most reliably, we need to automate that approach, and incorporate that automation into the existing data pipeline.
 ###Components:
 The main component to this stage will be the Analyzer, the automated machine learning module. The Analyzer should perform, at least:
