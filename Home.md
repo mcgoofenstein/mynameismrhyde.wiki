@@ -1,7 +1,7 @@
 #Project Roadmap
 ## Gather Market Data
 ###Goals:
-1)Use a combination of web APIs to find and download news and pricing information in real time for an arbitrary number of stock tickers based on an input list of symbols. 
+1Use a combination of web APIs to find and download news and pricing information in real time for an arbitrary number of stock tickers based on an input list of symbols. 
 2)Store the news and pricing data in a way which can be easily transferred to an automated data analysis pipeline.
 ###Progress
 This stage is almost feature-complete as of March 27 2015 (5 months in).
